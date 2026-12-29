@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="fi"><head><meta charset="utf-8">
+<title>Sivua ei löytynyt</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0;min-height:100vh;display:grid;place-content:center;justify-items:center;gap:20px;padding:20px;box-sizing:border-box;text-align:center;font:22px/1.4 system-ui,sans-serif;color:#20306b;background:#ffc22e}p{margin:0}a{color:#fff;background:#0058f8;padding:12px 24px;border-radius:12px;text-decoration:none}</style>
+<script>
+// Osoitteissa isoilla ja pienillä kirjaimilla on väliä. Väärin kirjoitettu nimi, esimerkiksi /pelihalli, viedään oikeaan paikkaan.
+const nimet = ['Pelihalli', 'Kickboxing', 'pierupeli', 'pierushakki', 'juhlapeli', 'urheilupelit'], alku = location.pathname.split('/')[1];
+const oikea = nimet.find(n => n.toLowerCase() === alku.toLowerCase());
+if (oikea && oikea !== alku) location.replace('/' + oikea + '/' + location.search + location.hash);
+</script>
+</head><body>
+<p>Täältä ei löytynyt mitään.</p>
+<a href="/Pelihalli/">Avaa Pelihalli</a>
+</body></html>
