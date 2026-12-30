@@ -2,7 +2,7 @@
 // Laitteelle ei tallenneta mitään, eikä nimiä, pelikoodeja tai muita tunnisteita lähetetä.
 // TILI on GoatCounter-osoitteen alkuosa: https://TILI.goatcounter.com. Kun se on tyhjä, mitään ei lähetetä.
 (() => {
-  const TILI = '';
+  const TILI = 'kajoster';
   const NIMET = {pelihalli: 'Pelihalli', pierupeli: 'Pierupeli', kickboxing: 'Kick Boxing', pierushakki: 'Pierushakki', juhlapeli: 'Juhlapeli', urheilupelit: 'Urheilupelit'};
   const osa = location.pathname.split('/')[1], peli = NIMET[osa.toLowerCase()] || osa;
   // Vain oikea sivusto lasketaan. Testit ja robotit (webdriver) jäävät pois.
